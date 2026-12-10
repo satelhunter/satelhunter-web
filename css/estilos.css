@@ -267,3 +267,10 @@ header.scrolled{box-shadow:0 6px 24px rgba(0,20,50,.10);background:rgba(255,255,
 .plan li.head{font-weight:700;padding-left:0}
 .plan li.head::before{display:none}
 .plan li small{font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.85);margin-top:4px}
+
+/* precio de lanzamiento */
+.price s{display:block;font-family:Inter,Arial,sans-serif;font-size:14px;font-weight:600;letter-spacing:0;text-align:right;text-decoration:line-through;opacity:.8}
+.price span small{display:block;font-weight:500;font-size:13px;opacity:.92;margin-top:2px}
+.price span{flex:1 1 0;min-width:0}
+.price b{flex:0 0 auto}
+.plan.adv .price div{align-items:flex-end}
