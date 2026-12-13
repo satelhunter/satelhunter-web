@@ -186,7 +186,8 @@
 </article>
 
 </div>
-<p class="legal">Precios antes de IGV. Precios de lanzamiento de Protección Avanzada y Protección Táctica Premium válidos hasta enero de 2027 o hasta agotar las unidades asignadas, lo que ocurra primero. Motos, Bajaj/Torito y tractos tienen tarifa propia. El Antiasalto de Proximidad complementa al GPS; no lo sustituye.</p>
+<div class="renew rv"><span class="ri" aria-hidden="true">🍬</span><p><b>Renovación anual desde S/&nbsp;0.41 al día.</b> Menos que un caramelo por saber dónde está tu vehículo todos los días del año.</p><a class="btn wa" href="https://wa.me/51965798116?text=Hola%20SATEL%20HUNTER%2C%20quiero%20saber%20la%20renovaci%C3%B3n%20de%20mi%20plan." target="_blank" rel="noopener">Consultar mi plan →</a></div>
+<p class="legal">Precios antes de IGV. Renovación anual desde S/ 150 (S/ 0.41 al día), según plan y modalidad. Precios de lanzamiento de Protección Avanzada y Protección Táctica Premium válidos hasta enero de 2027 o hasta agotar las unidades asignadas, lo que ocurra primero. Motos, Bajaj/Torito y tractos tienen tarifa propia. El Antiasalto de Proximidad complementa al GPS; no lo sustituye.</p>
 </div></section>
 
 <!-- 5. Plan de 4 pasos -->
@@ -296,6 +297,7 @@ if(a.closest('header'))return 'menu';
 if(a.closest('footer'))return 'pie de pagina';
 const c=a.closest('.case');if(c)return 'caso: '+c.querySelector('.lbl').textContent;
 const p=a.closest('.plan');if(p)return 'plan: '+p.querySelector('h3').textContent;
+if(a.closest('.renew'))return 'renovacion';
 if(a.closest('.hero'))return 'portada';
 if(a.closest('.close'))return 'cierre';
 return 'otro';
