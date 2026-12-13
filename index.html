@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SATEL HUNTER® | Rastreo GPS vehicular</title>
+<title>SATEL HUNTER® | Rastreo GPS vehicular 4G en Lima y todo el Perú</title>
 <meta name="claude:search" content="Página web de SATEL HUNTER, empresa peruana de rastreo y protección vehicular GPS 4G. Muestra la alerta de encendido de las 3:12 a. m., casos por tipo de vehículo, la app en funcionamiento, tres planes con precios, pasos de atención, preguntas frecuentes y contacto por WhatsApp. Landing de una sola página en azul marino y negro con fotos reales.">
-<meta name="description" content="Rastreo GPS 4G para autos, taxis, motos, Bajaj/Torito y flotas. Recibe la alerta en tu celular, ve dónde está tu vehículo y decide a tiempo. Instalación a nivel nacional.">
+<meta name="description" content="Rastreo GPS 4G para autos, taxis, motos, Bajaj/Torito y flotas. Recibe la alerta en tu celular, ve dónde está tu vehículo y decide a tiempo. Taller en Villa El Salvador, Lima, e instalación a nivel nacional.">
 <meta property="og:title" content="SATEL HUNTER® | Rastreo GPS vehicular">
 <meta property="og:description" content="Alguien enciende tu vehículo. ¿Te enterarías? Rastreo GPS 4G con alertas en tu celular.">
 <meta property="og:image" content="https://satelhunter.com/img/og-satelhunter.jpg">
@@ -20,6 +20,27 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://satelhunter.com/">
 <meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"LocalBusiness",
+"name":"SATEL HUNTER®",
+"description":"Rastreo y protección vehicular GPS 4G para autos, taxis, motos, Bajaj/Torito, tractos y flotas.",
+"slogan":"Información para decidir. Confianza para actuar.",
+"url":"https://satelhunter.com/",
+"logo":"https://satelhunter.com/img/logo-lema.webp",
+"image":"https://satelhunter.com/img/og-satelhunter.jpg",
+"telephone":"+51965798116",
+"email":"ventas@satelhunter.com",
+"address":{"@type":"PostalAddress","addressLocality":"Villa El Salvador","addressRegion":"Lima","addressCountry":"PE"},
+"areaServed":{"@type":"Country","name":"Perú"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"19:00"}],
+"contactPoint":[
+{"@type":"ContactPoint","contactType":"sales","telephone":"+51965798116","availableLanguage":"es"},
+{"@type":"ContactPoint","contactType":"sales","telephone":"+51904437618","availableLanguage":"es"}
+]
+}
+</script>
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -215,7 +236,7 @@
 <footer class="band" style="padding-block:28px"><div class="wrap">
 <span>© SATEL HUNTER®</span>
 <span>ventas@satelhunter.com</span>
-<span>WhatsApp <a class="nw" href="https://wa.me/51965798116?text=Hola%20SATEL%20HUNTER%2C%20quiero%20informaci%C3%B3n.">965 798 116</a> / <span class="nw">904 437 618</span></span>
+<span>WhatsApp <a class="nw" href="https://wa.me/51965798116?text=Hola%20SATEL%20HUNTER%2C%20quiero%20informaci%C3%B3n.">965 798 116</a> / <a class="nw" href="https://wa.me/51904437618?text=Hola%20SATEL%20HUNTER%2C%20quiero%20informaci%C3%B3n.">904 437 618</a></span>
 <span>Lunes a sábado, 8 a. m. a 7 p. m.</span>
 </div></footer>
 
@@ -247,6 +268,42 @@ steps.forEach((s,n)=>s.addEventListener('mouseenter',()=>{show(n);}));
 }
 const tip=document.getElementById('tip');
 if(tip){setTimeout(()=>{tip.classList.add('show');setTimeout(()=>tip.classList.remove('show'),6000);},7000);}
+}
+</script>
+<script>
+/* Medición de clics a WhatsApp (gratis).
+   Para activarla, pega tus identificadores y publica:
+   GA4_ID: Google Analytics > Administrar > Flujos de datos (formato G-XXXXXXXXXX).
+   META_PIXEL_ID: Meta Business > Administrador de eventos > Píxel (solo números).
+   Si se dejan vacíos, la página no carga nada de terceros. */
+{
+const GA4_ID='';
+const META_PIXEL_ID='';
+if(GA4_ID){
+const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+GA4_ID;document.head.appendChild(g);
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+gtag('js',new Date());gtag('config',GA4_ID);
+}
+if(META_PIXEL_ID){
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',META_PIXEL_ID);fbq('track','PageView');
+}
+const where=a=>{
+if(a.classList.contains('float'))return 'boton flotante';
+if(a.closest('header'))return 'menu';
+if(a.closest('footer'))return 'pie de pagina';
+const c=a.closest('.case');if(c)return 'caso: '+c.querySelector('.lbl').textContent;
+const p=a.closest('.plan');if(p)return 'plan: '+p.querySelector('h3').textContent;
+if(a.closest('.hero'))return 'portada';
+if(a.closest('.close'))return 'cierre';
+return 'otro';
+};
+document.addEventListener('click',e=>{
+const a=e.target.closest('a[href*="wa.me/"]');if(!a)return;
+const ubicacion=where(a);const numero=(a.href.match(/wa\.me\/(\d+)/)||[])[1]||'';
+if(window.gtag)gtag('event','clic_whatsapp',{ubicacion,numero,transport_type:'beacon'});
+if(window.fbq)fbq('track','Contact',{content_name:ubicacion});
+});
 }
 </script>
 </body>
